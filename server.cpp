@@ -1,11 +1,3 @@
-/**
- * @file server.cpp
- * @author Шумкин К.С.
- * @version 1.0
- * @date 04.12.2026
- * @copyright ИБСТ ПГУ
- * @brief Реализация TCP-сервера
- */
 #include "server.h"
 #include "auth_manager.h"
 #include "calculator.h"
