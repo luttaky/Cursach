@@ -1,12 +1,3 @@
-/**
- * @file errors.h
- * @author Шумкин К.С.
- * @version 1.0
- * @date 04.12.2026
- * @copyright ИБСТ ПГУ
- * @brief Иерархия исключений сервера
- * @warning Это учебный пример
- */
 #pragma once
 #include <stdexcept>
 #include <string>
