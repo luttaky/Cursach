@@ -1,0 +1,23 @@
+# Файл конфигурации Doxygen для сервера vcalc
+# Запуск: doxygen Doxyfile
+PROJECT_NAME           = "vcalc - сервер вычисления суммы квадратов"
+PROJECT_NUMBER         = 1.0
+PROJECT_BRIEF          = "Курсовая работа: программная реализация сетевого сервера"
+OUTPUT_DIRECTORY       = doc
+INPUT                  = errors.h logger.h logger.cpp config_parser.h config_parser.cpp \
+                         client_database.h client_database.cpp auth_manager.h auth_manager.cpp \
+                         calculator.h calculator.cpp server.h server.cpp main.cpp
+INPUT_ENCODING         = UTF-8
+OUTPUT_LANGUAGE        = Russian
+EXTRACT_ALL            = NO
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_NO_PARAMDOC       = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = YES
+LATEX_OUTPUT           = latex
+USE_PDFLATEX           = YES
+PDF_HYPERLINKS         = YES
+HAVE_DOT               = NO
