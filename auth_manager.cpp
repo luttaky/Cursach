@@ -1,11 +1,3 @@
-/**
- * @file auth_manager.cpp
- * @author Шумкин К.С.
- * @version 1.0
- * @date 04.12.2026
- * @copyright ИБСТ ПГУ
- * @brief Реализация подсистемы аутентификации на библиотеке Crypto++
- */
 #include "auth_manager.h"
 #include <cctype>
 #include <cstdint>
