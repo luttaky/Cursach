@@ -1,11 +1,3 @@
-/**
- * @file client_database.cpp
- * @author Шумкин К.С.
- * @version 1.0
- * @date 04.12.2026
- * @copyright ИБСТ ПГУ
- * @brief Реализация базы клиентов
- */
 #include "client_database.h"
 #include "errors.h"
 #include <fstream>
