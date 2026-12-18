@@ -1,12 +1,3 @@
-/**
- * @file auth_manager.h
- * @author Шумкин К.С.
- * @version 1.0
- * @date 04.12.2026
- * @copyright ИБСТ ПГУ
- * @brief Заголовочный файл модуля аутентификации
- * @warning Это учебный пример; используется библиотека Crypto++
- */
 #pragma once
 #include <string>
 
