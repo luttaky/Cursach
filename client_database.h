@@ -1,12 +1,3 @@
-/**
- * @file client_database.h
- * @author Шумкин К.С.
- * @version 1.0
- * @date 04.12.2026
- * @copyright ИБСТ ПГУ
- * @brief Заголовочный файл модуля базы клиентов
- * @warning Это учебный пример
- */
 #pragma once
 #include <map>
 #include <string>
