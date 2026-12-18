@@ -1,11 +1,3 @@
-/**
- * @file main.cpp
- * @author Шумкин К.С.
- * @version 1.0
- * @date 04.12.2026
- * @copyright ИБСТ ПГУ
- * @brief Точка входа сервера vcalc
- */
 #include <csignal>
 #include <iostream>
 #include "config_parser.h"
