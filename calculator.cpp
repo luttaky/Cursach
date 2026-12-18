@@ -1,11 +1,3 @@
-/**
- * @file calculator.cpp
- * @author Шумкин К.С.
- * @version 1.0
- * @date 04.12.2026
- * @copyright ИБСТ ПГУ
- * @brief Реализация вычисления суммы квадратов
- */
 #include "calculator.h"
 
 void Calculator::add(const int16_t* data, std::size_t count)
