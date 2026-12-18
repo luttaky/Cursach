@@ -1,7 +1,3 @@
-/**
- * @file tests.cpp
- * @brief Модульные тесты сервера vcalc (UnitTest++)
- */
 #include <UnitTest++/UnitTest++.h>
 
 #include <cstdio>
